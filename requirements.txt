@@ -1,0 +1,11 @@
+streamlit
+pandas
+altair
+wordcloud
+numpy<2
+python-dateutil
+requests
+beautifulsoup4
+lxml
+transformers
+torch
