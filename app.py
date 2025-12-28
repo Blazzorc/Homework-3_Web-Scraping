@@ -3,7 +3,10 @@ import pandas as pd
 import json
 
 # Razširi stran čez celotno širino
-st.set_page_config(layout="wide")
+st.set_page_config(
+    page_title="HW3 - Web Scraping",
+    layout="wide"
+)
 
 st.title("Scraped Data Preview")
 
